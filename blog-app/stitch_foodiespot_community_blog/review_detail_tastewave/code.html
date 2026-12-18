@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#653e00", "on-secondary-fixed": "#2a1700", "secondary-fixed": "#ffddb8", "tertiary": "#4e45d5", "primary-fixed": "#ffdbd0", "on-primary-fixed": "#390b00", "tertiary-fixed-dim": "#c3c0ff", "primary-container": "#ca4a1c", "on-secondary-container": "#684000", "surface-dim": "#dad9e3", "on-secondary": "#ffffff", "surface-container-low": "#f4f2fd", "inverse-on-surface": "#f1effa", "surface-container": "#eeedf7", "on-tertiary-fixed": "#100069", "on-background": "#1a1b22", "secondary": "#855300", "inverse-primary": "#ffb59d", "on-error-container": "#93000a", "on-tertiary": "#ffffff", "surface-bright": "#fbf8ff", "background": "#fbf8ff", "on-surface": "#1a1b22", "tertiary-fixed": "#e3dfff", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "secondary-fixed-dim": "#ffb95f", "surface-tint": "#ab3504", "on-surface-variant": "#59413a", "on-error": "#ffffff", "primary": "#a83301", "on-tertiary-fixed-variant": "#372abf", "primary-fixed-dim": "#ffb59d", "error-container": "#ffdad6", "tertiary-container": "#6860ef", "surface-variant": "#e3e1ec", "outline": "#8d7168", "surface": "#fbf8ff", "surface-container-highest": "#e3e1ec", "inverse-surface": "#2f3038", "secondary-container": "#fea619", "on-tertiary-container": "#fffbff", "on-primary-fixed-variant": "#842500", "error": "#ba1a1a", "on-primary-container": "#fffbff", "surface-container-high": "#e8e7f1", "outline-variant": "#e1bfb5" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-lg": "1.5rem", "margin-mobile": "1rem", "space-xl": "2.5rem", "gutter-mobile": "1rem", "margin": "2rem", "space-md": "1rem", "gutter": "1.5rem", "space-xs": "0.25rem" }, "fontFamily": { "body-md": [ "Plus Jakarta Sans" ], "display-hero-mobile": [ "Playfair Display" ], "title-md": [ "Plus Jakarta Sans" ], "title-lg": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "body-lg": [ "Plus Jakarta Sans" ], "display-hero": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "headline-lg-mobile": [ "Playfair Display" ], "label-sm": [ "Plus Jakarta Sans" ], "headline-lg": [ "Playfair Display" ], "label-md": [ "Plus Jakarta Sans" ] }, "fontSize": { "body-md": [ "15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "title-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" } ], "title-lg": [ "18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-sm": [ "13px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" } ], "body-lg": [ "18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-md": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "letterSpacing": "-0.005em", "fontWeight": "600" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "700" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "label-md": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-20 max-w-[1280px] mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm shrink-0"><img alt="Tastewave Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VsMgFvQrNLoguyS_P7rdRBZ64guvKICLsCHRRLKXxN1w-lYsmwK381hU0l466yU5gGAdZmrLQAh3n4XVURJTM8c9E0JZOX50AI3x3tkS1ZL2avF8jXUv_F1xtXut_83ElO54fpiuSK-gUqmYUeXAzvyroCzw7zjMHV_9upnJLvl0jqcH8zzCuTRf-kYsJPBlLwuMFQ_Td64i9FuzC5Q9tDTsCncvINP8QfWsaBJdeC"/><a class="font-headline-sm text-headline-sm text-on-surface tracking-tight hover:text-primary transition-colors" data-path="explore-feed" href="#">Tastewave</a><span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed border border-primary/20">BETA</span></div><div class="hidden xl:flex items-center gap-space-md flex-1 max-w-2xl px-space-md"><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-outline-variant/50 bg-surface hover:bg-surface-container-low transition-colors text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0" type="button"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span>Brooklyn, NY · Within 5 mi</span><span class="material-symbols-outlined text-[16px]">arrow_drop_down</span></button><div class="relative flex-1"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">search</span><input class="w-full h-10 pl-9 pr-3 rounded-lg border border-outline-variant/50 bg-surface focus:bg-surface-container-lowest focus:border-primary focus:outline-none transition-colors font-body-sm text-body-sm text-on-surface placeholder:text-outline" placeholder="Search dishes, spots, cuisines..." type="text"/></div><nav class="flex items-center gap-space-md shrink-0" data-active-classes="text-primary font-title-md border-b-2 border-primary pb-1"><a aria-current="page" class="transition-colors text-primary font-title-md border-b-2 border-primary pb-1" data-path="explore-feed" href="#">Explore Feed</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="popular-spots" href="#">Popular Spots</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="saved-bites" href="#">Saved Bites</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="food-map" href="#">Food Map</a></nav></div><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-1.5 h-10 px-4 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all shadow-sm font-title-md text-title-md" data-path="post-a-bite" href="#"><span class="material-symbols-outlined text-[20px]">add</span><span>Post a Bite</span></a><button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-1.5 pl-space-xs border-l border-outline-variant/40"><button aria-label="User Menu" class="flex items-center gap-1 p-0.5 rounded-full hover:ring-2 hover:ring-primary/40 transition-all" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVceiTUkznhfrHE2bC2p0SU_wC6dKKxdcnXxTplb8CvObc4mUc3ZWgXH9nduXK3ecBpRZgODXelqMpXRCEOYb62sWpxD-AuVTPAiyy78iy7ZgJxfNaQ6ZYlmXlPh-cMtx31b-UFX4sbcClMhcjbH6cXV8LPC8cEscKOY89M1nb2nfbi4wuTK9VCp2ahvHqqGzf-Q3OUZzvqEMpHh8w9qiHdUzB5nfBD5ZU4-MWLEA"/><span class="material-symbols-outlined text-[18px] text-outline">keyboard_arrow_down</span></button></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-280px)]"><div class="flex flex-col w-full">
+<div class="max-w-[1280px] w-full mx-auto px-margin-mobile md:px-margin py-space-md">
+<!-- Section 1: Breadcrumb & Top Meta -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-body-sm font-body-sm text-outline mb-space-sm overflow-x-auto whitespace-nowrap">
+<a class="hover:text-primary transition-colors" data-path="explore-feed" href="#">Explore Feed</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" data-path="explore-feed" href="#">Japanese &amp; Ramen</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" data-path="popular-spots" href="#">Nami Nami</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-title-md">Charred Miso Butter Ramen</span>
+</nav>
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md pb-space-md">
+<div class="space-y-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-primary/10 text-primary">Williamsburg Epicurean Pick</span>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed">Winter Viral Highlight</span>
+<span class="flex items-center gap-1 font-label-md text-label-md text-outline">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+            Verified Tasting Dispatch
+          </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">
+          Charred Miso Butter Ramen <span class="font-headline-md text-headline-sm text-on-surface-variant italic font-normal">(濃厚味噌ラーメン)</span>
+</h1>
+<div class="flex flex-wrap items-center gap-y-2 gap-x-space-md pt-1">
+<a class="font-title-lg text-title-lg text-primary hover:text-primary-container transition-colors flex items-center gap-1" href="#">
+<span>Nami Nami Ramen Bar</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<div class="flex items-center gap-1.5 bg-surface-container-high px-2.5 py-1 rounded-lg">
+<span class="flex text-secondary text-[16px] leading-none">★★★★★</span>
+<span class="font-title-md text-title-md text-on-surface">4.9</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(142 community logs • Top 1% Ramen in NYC)</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+<span class="text-on-surface">142 Bedford Ave, Williamsburg, Brooklyn, NY 11211</span>
+</div>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<a class="text-primary font-title-md hover:underline" href="#map-section">View on Map</a>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<div class="flex items-center gap-1 font-title-md text-[#15803d]">
+<span class="w-2 h-2 rounded-full bg-[#15803d] animate-pulse"></span>
+<span>Open Now</span>
+<span class="text-outline font-normal">• Closes 11:00 PM</span>
+</div>
+</div>
+</div>
+<!-- Action Row -->
+<div class="flex flex-wrap items-center gap-space-xs pt-space-sm lg:pt-0 shrink-0">
+<button class="h-10 px-4 rounded-xl bg-surface-container-high hover:bg-surface-container-highest transition-all flex items-center gap-2 font-title-md text-title-md text-on-surface shadow-sm" id="bookmark-btn" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary" id="bookmark-icon">bookmark_border</span>
+<span id="bookmark-text">Save Bite</span>
+</button>
+<button class="h-10 px-4 rounded-xl bg-surface-container-high hover:bg-surface-container-highest transition-all flex items-center gap-2 font-title-md text-title-md text-on-surface shadow-sm" id="share-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">ios_share</span>
+<span>Share</span>
+</button>
+<a class="h-10 px-4 rounded-xl bg-surface-container-high hover:bg-surface-container-highest transition-all flex items-center gap-2 font-title-md text-title-md text-on-surface shadow-sm" href="#submit-review-card">
+<span class="material-symbols-outlined text-[18px] text-tertiary">add_a_photo</span>
+<span>Check In</span>
+</a>
+<button class="h-10 px-5 rounded-xl bg-primary hover:bg-primary-container text-on-primary transition-all flex items-center gap-2 font-title-md text-title-md shadow-md active:scale-95" id="log-bite-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">restaurant</span>
+<span>I Ate Here</span>
+</button>
+</div>
+</div>
+<!-- Section 2: Interactive Photo & Media Showcase -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter my-space-md">
+<!-- Main Hero Media (8 cols) -->
+<div class="lg:col-span-8 group relative rounded-2xl overflow-hidden shadow-md bg-surface-container-low min-h-[380px] lg:min-h-[500px] flex flex-col justify-end">
+<img alt="Charred Miso Butter Ramen Main" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Steaming hot artisanal Japanese charred miso butter ramen bowl in a dark ceramic stoneware vessel, topped with perfectly caramelized chashu pork belly slices, golden charred sweet corn kernels, a glossy halved ajitsuke soft-boiled egg with custardy orange yolk, scallions, menma bamboo shoots, and melting artisanal Hokkaido butter floating atop a rich savory terracotta-tinged broth, high-end warm editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0jA4KY68HewWVIoF1vRRJLKyx32KnLuK2WI32N5GkWEmjGIXBl_ZR5fei-5k6g0HhTFep4Y5RzYojutdBHtHD-fn_WlWgqwPM3YzAmKVGqLutcFkD74ry6A7PmGDJYwDpcGLRw8cW5xcS9x2NEROHI_zw7Aml7zygxADYrLNVJFu_B2Zu0nVqxngPmtYr458t_HcOimY7Q5w3oxglW5XBrR2jawjX59h1CYR8h8E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-inverse-surface/20 to-transparent pointer-events-none"></div>
+<div class="relative z-10 p-space-md md:p-space-lg flex items-end justify-between">
+<div class="space-y-1">
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-lowest/90 backdrop-blur-md text-on-surface shadow-sm">Lead Shot by Curator</span>
+<h2 class="font-headline-sm text-headline-sm text-surface-bright tracking-tight drop-shadow-sm">The Signature Miso Butter Pour</h2>
+<p class="font-body-sm text-body-sm text-surface-container-low/90 max-w-lg">Charred sweet corn roasted over binchotan charcoal, glazed with whipped fermented garlic butter.</p>
+</div>
+<button aria-label="Expand image" class="p-2.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-on-surface hover:bg-surface-container-lowest transition-transform hover:scale-110 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[22px]">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- 4-Thumbnail Grid (4 cols) -->
+<div class="lg:col-span-4 grid grid-cols-2 gap-gutter h-full">
+<div class="group relative rounded-2xl overflow-hidden shadow-sm bg-surface-container-low min-h-[160px] lg:min-h-0 flex flex-col justify-end">
+<img alt="Noodle Pull" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Chopsticks lifting springy yellow handmade alkaline ramen noodles from a rich glossy miso broth, glistening noodle pull with scattered scallions, dramatic steam rising, macro photography with warm golden hour tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJTg50egcq5SGlRwnifiuXCThexz6VdmNi4DWUIUKknVDCDY2ig-S06NHiFVRBniYVAX4RwDa29C8Jd94RfoPTlHIntzQ_GlrgHhonzq86_G2RZ3_lHtztRI18Y5Jj-pDGPp_5whz6CbWKfLues3xdOuHfnDOVmWHKvSReJh_EVTPuNitKse6VHDsOUKKah4sTloaCZJEv8MQb8dmDlRM07TIA9Z_I3GXTh3HSaVk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 to-transparent"></div>
+<span class="relative z-10 p-2 font-label-sm text-label-sm text-surface-bright">Springy noodle pull</span>
+</div>
+<div class="group relative rounded-2xl overflow-hidden shadow-sm bg-surface-container-low min-h-[160px] lg:min-h-0 flex flex-col justify-end">
+<img alt="Pan-fried Crispy Gyoza" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Golden crisp pan-fried pork and garlic chive gyoza dumplings aligned on an oblong ceramic slate plate with lacey crispy skirt wings and spicy rayu ponzu dipping sauce, soft natural izakaya lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB78AVghpsGLNIrtiyT6qR-TVMGWRYKdLDSlXIQBVhOZqvogA_YLR_PptFulpmqonBMv7zSb36DjapiNy4OqEESvgGpxUHwpVXkRs2vKAifAzrFdV-8h5vqzCN30YmRE7heplNlXHHMlX833fGBxBtDJvHTgmWs-uFFhKksuhh7zLpV9_avUPj10WRXQxrFAnotu-5kPa-LVsl4pN10q4QcMNriZyomagXsm9xverE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 to-transparent"></div>
+<span class="relative z-10 p-2 font-label-sm text-label-sm text-surface-bright">Lacey skirt gyoza</span>
+</div>
+<div class="group relative rounded-2xl overflow-hidden shadow-sm bg-surface-container-low min-h-[160px] lg:min-h-0 flex flex-col justify-end">
+<img alt="Counter Ambience" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Intimate wooden counter bar interior of Nami Nami ramen shop in Williamsburg Brooklyn, warm cedar wood planks, paper lantern pendant lights glowing, chefs preparing broth behind steaming cauldrons, cinematic moody atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcZ2RZrM52VprnhF2pgYFHVWkcTx445uci4o6tlMbwJOSPnFBzGCT7uzptYqn_VKJg8977MBRngtcu4u0hJ1c0Yt3YsIel3IIgxs0IGKqQbDsNJrPL8IaHcd0wSf0BUna8LRSLnLUGRmQXYvNC_uNrNXRKbkxVeLqQJ1IUOph2o_TdePYRaaPYXtxqzvdjZuMkEYeH9Z2MSELClD_nPPx27K_boPjsLJxwGXmfBIw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 to-transparent"></div>
+<span class="relative z-10 p-2 font-label-sm text-label-sm text-surface-bright">Cedar counter vibes</span>
+</div>
+<div class="group relative rounded-2xl overflow-hidden shadow-sm bg-surface-container-low min-h-[160px] lg:min-h-0 flex items-center justify-center cursor-pointer">
+<img alt="Rayu oil drizzle" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 filter brightness-75" data-alt="Close up drizzle of housemade crimson red chili rayu oil over custardy soft boiled egg yolk with sesame seeds and micro cilantro, high speed macro food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN_Ab5GVfVwpb038GKShbkpToKTWn6Cmjkg95i9e8f-Q7AGTjLdGg7phPpPvtCUA-6-I-MpHPQ-hBqF2zcY1RDhe_zSUQfIbFl0nYD1wCv8M8fUy7mbstAtQRjGIg7jyArLF6WvwPBZb5avAZTIUPndgr7fPJQhVro0TRCQBwuQsT8aa9UFOgrQWKegncZl-aJAzbQvQW5nIHiTm4jze-yaoSuaebZ289pI6Uk6M0"/>
+<div class="absolute inset-0 bg-inverse-surface/60 backdrop-blur-xs flex flex-col items-center justify-center p-3 text-center transition-colors group-hover:bg-inverse-surface/40">
+<span class="material-symbols-outlined text-[26px] text-surface-bright mb-1">photo_library</span>
+<span class="font-title-md text-title-md text-surface-bright leading-tight">+18 More</span>
+<span class="font-label-sm text-label-sm text-surface-container-low">Diner Snapshots</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Sub-Navigation Pill Tabs -->
+<div class="flex items-center gap-1.5 p-1 rounded-xl bg-surface-container-high w-fit my-space-md">
+<button class="px-4 py-2 rounded-lg font-title-md text-title-md bg-surface-container-lowest text-on-surface shadow-sm">The Review</button>
+<button class="px-4 py-2 rounded-lg font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors">Menu &amp; Pairings</button>
+<button class="px-4 py-2 rounded-lg font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors">Location &amp; Secret Tips</button>
+</div>
+<!-- Main Layout: 8 cols Primary Review & Discussion, 4 cols Sticky Sidebar -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Primary Column (8 cols) -->
+<div class="lg:col-span-8 space-y-space-lg">
+<!-- Section 3: Scorecard & Multi-Metric Breakdown Card -->
+<section class="rounded-2xl bg-surface-container-lowest p-space-md md:p-space-lg shadow-sm">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-space-md gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Tasting Matrix</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Curator Evaluation Breakdown</h2>
+</div>
+<div class="flex items-baseline gap-2 bg-primary/10 px-4 py-2 rounded-xl">
+<span class="font-headline-md text-headline-md text-primary font-bold">4.85</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ 5.0 Composite</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Metric 1 -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between font-title-md text-title-md text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">soup_kitchen</span>
+                  Broth &amp; Flavor Depth
+                </span>
+<span class="font-bold">5.0 <span class="font-normal text-outline">/ 5.0</span></span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-primary transition-all duration-700 w-full"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">18-hour simmered bone reduction emulsified with aged red miso.</p>
+</div>
+<!-- Metric 2 -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between font-title-md text-title-md text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">ramen_dining</span>
+                  Noodle Texture &amp; Chew (Koshi)
+                </span>
+<span class="font-bold">4.8 <span class="font-normal text-outline">/ 5.0</span></span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-secondary-container transition-all duration-700" style="width: 96%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hand-cut #18 wavy wheat noodles with firm resistance.</p>
+</div>
+<!-- Metric 3 -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between font-title-md text-title-md text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">payments</span>
+                  Portion &amp; Value for Money
+                </span>
+<span class="font-bold">4.6 <span class="font-normal text-outline">/ 5.0</span></span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-tertiary transition-all duration-700" style="width: 92%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">$21.50 includes generous Berkshire chashu slabs.</p>
+</div>
+<!-- Metric 4 -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between font-title-md text-title-md text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">storefront</span>
+                  Ambience &amp; Service Pace
+                </span>
+<span class="font-bold">4.9 <span class="font-normal text-outline">/ 5.0</span></span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-primary-container transition-all duration-700" style="width: 98%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tight 14-stool counter, lofi vinyl playlist, rapid turn.</p>
+</div>
+</div>
+<!-- Badges & Dietary Tags -->
+<div class="pt-space-md flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-on-surface">Rich &amp; Heavy Broth</span>
+<span class="px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-on-surface">Comfort Food Royalty</span>
+<span class="px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-on-surface">Tonkotsu &amp; Berkshire Base</span>
+<span class="px-3 py-1 rounded-full font-label-md text-label-md bg-primary-fixed text-on-primary-fixed">Spice Level: Mild-Medium</span>
+<span class="px-3 py-1 rounded-full font-label-md text-label-md bg-secondary-fixed text-on-secondary-fixed">No Reservations (Walk-in Only)</span>
+</div>
+</section>
+<!-- Section 4: In-Depth Editorial Review -->
+<article class="rounded-2xl bg-surface-container-lowest p-space-md md:p-space-lg shadow-sm space-y-space-md">
+<!-- Author Profile -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-md gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<img alt="Julian Vance Critic Avatar" class="w-14 h-14 rounded-full object-cover shadow-sm" data-alt="Headshot of a modern culinary writer with spectacles and dark linen chef apron smiling against a minimalist kitchen background, soft diffused light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAJCQ5mUQG8ks4fztjbUrqp9AsWeDOEAOsnRxNiekUqXx_lSukzL9zmUSZ8fGvqTaKh4ML8PS23raB7VTW35ecP9PuadTq0JrLI-sglu_-davDa-fT6Obzaek9wsIiUizb31h5gZ9UYZP-NbDeG9JhbzC2hHL_mA-4AtZG9yNAUspjrgNjktEyYX3vWdBfj0RvgfUH2RNezv111Wd8YTGNCmEshTou_zUWgXRvs0g"/>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-title-lg text-title-lg text-on-surface">Julian Vance</h3>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary/10 text-primary">Top Food Critic</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline">240 Verifications • Williamsburg Resident &amp; Noodle Archivist</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline">Tasted on Oct 24, 2024</span>
+<button class="h-9 px-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors font-title-md text-title-md text-on-surface" id="follow-author-btn" type="button">
+                Follow
+              </button>
+</div>
+</div>
+<!-- Editorial Body -->
+<div class="space-y-space-sm text-on-surface leading-relaxed font-body-lg text-body-lg">
+<p>
+              In a city swarming with featherweight chicken paitan and lukewarm tonkotsu knockoffs, Nami Nami’s <strong class="text-on-surface font-title-lg">Charred Miso Butter Ramen</strong> strikes like a revelation. Located just off Bedford Avenue inside a cedar-lined bunker with only 14 counter seats, this dish is not an exercise in delicate restraint—it is an unabashed celebration of savoriness, heat, and fat.
+            </p>
+<p>
+              The architecture of the bowl begins with an 18-hour pork marrow reduction blended with a custom blend of Sendai red miso and sweet Kyoto white miso. But the master stroke is the wok-charred sweet corn and the square pat of house-fermented garlic butter placed directly on top. As you lean over the steaming bowl, the butter slowly liquefies into the terracotta-hued soup, coating each wave of alkaline noodle in liquid gold.
+            </p>
+<!-- Callout Quote -->
+<div class="p-space-md my-space-md rounded-2xl bg-surface-container-low shadow-xs">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[32px] text-primary shrink-0">format_quote</span>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface italic">
+                    “The 18-hour broth possesses an astonishing, primal depth—sweetened by the charred kernels, anchored by the smoky miso crust, and unified by melting cultured butter.”
+                  </p>
+<span class="block mt-2 font-label-md text-label-md text-primary">— Julian Vance, The Tastewave Dispatch</span>
+</div>
+</div>
+</div>
+<p>
+              The chashu deserves its own canonization. Rather than soggy rolled discs, Chef Kenji slices thick Berkshire pork belly, torched to order over white binchotan until the exterior fat crackles with caramelized fissures while the center remains spoon-tender. The accompanying <strong class="text-on-surface font-title-lg">Crispy Skirt Gyoza</strong> ($11 for five) arrived with an intricate, paper-thin golden lattice connecting them—crackly on the base, intensely juicy inside with minced pork shoulder, ginger root, and Chinese leek.
+            </p>
+<!-- Pro-Tips Bento Block -->
+<div class="rounded-xl bg-secondary-fixed/40 p-space-md mt-space-md text-on-secondary-fixed">
+<div class="flex items-center gap-2 mb-2 font-title-lg text-title-lg">
+<span class="material-symbols-outlined text-secondary">lightbulb</span>
+<h4>Insider Tasting Protocol &amp; Pro Tips</h4>
+</div>
+<ul class="space-y-1.5 font-body-md text-body-md list-disc list-inside">
+<li><strong class="font-title-md">Queue Timing:</strong> Arrive strictly by 5:15 PM for the 5:30 PM first seating. By 6:15 PM, the line wraps past North 7th St.</li>
+<li><strong class="font-title-md">The Egg Hack:</strong> The bowl comes with half an ajitsuke egg; always order the extra whole marinated egg—the yolk runny-ratio here is legendary.</li>
+<li><strong class="font-title-md">Broth Request:</strong> Request <em class="italic">“Katame”</em> (firm noodles) so the chew endures through the rich, piping hot temperature of the soup.</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- Section 5: Interactive Review Submission Box -->
+<section class="rounded-2xl bg-surface-container-lowest p-space-md md:p-space-lg shadow-sm" id="submit-review-card">
+<div class="flex items-center justify-between pb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Join The Tasting Log</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Your Rating &amp; Foodie Review</h3>
+</div>
+<span class="font-label-md text-label-md text-outline">Signed in as @alex_eats</span>
+</div>
+<form class="space-y-space-md pt-space-xs" id="review-form" onsubmit="event.preventDefault();">
+<!-- Star Rating Widget -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Overall Flavor Score</span>
+<span class="font-body-sm text-body-sm text-outline" id="star-label">Click stars to rate this bowl</span>
+</div>
+<div class="flex items-center gap-1 cursor-pointer" id="star-container">
+<button aria-label="Rate 1 star" class="star-btn text-surface-dim hover:text-secondary transition-colors text-[28px] focus:outline-none" data-val="1" type="button">★</button>
+<button aria-label="Rate 2 stars" class="star-btn text-surface-dim hover:text-secondary transition-colors text-[28px] focus:outline-none" data-val="2" type="button">★</button>
+<button aria-label="Rate 3 stars" class="star-btn text-surface-dim hover:text-secondary transition-colors text-[28px] focus:outline-none" data-val="3" type="button">★</button>
+<button aria-label="Rate 4 stars" class="star-btn text-surface-dim hover:text-secondary transition-colors text-[28px] focus:outline-none" data-val="4" type="button">★</button>
+<button aria-label="Rate 5 stars" class="star-btn text-surface-dim hover:text-secondary transition-colors text-[28px] focus:outline-none" data-val="5" type="button">★</button>
+</div>
+</div>
+<!-- Quick Sentiment Tags -->
+<div>
+<label class="block font-title-md text-title-md text-on-surface mb-2">Quick Tags</label>
+<div class="flex flex-wrap gap-2" id="quick-tags">
+<button class="tag-chip px-3 py-1.5 rounded-lg text-body-sm font-title-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" type="button">Transcendent Broth</button>
+<button class="tag-chip px-3 py-1.5 rounded-lg text-body-sm font-title-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" type="button">Great Value ($)</button>
+<button class="tag-chip px-3 py-1.5 rounded-lg text-body-sm font-title-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" type="button">Worth The Line</button>
+<button class="tag-chip px-3 py-1.5 rounded-lg text-body-sm font-title-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" type="button">Heavy / Rich</button>
+<button class="tag-chip px-3 py-1.5 rounded-lg text-body-sm font-title-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" type="button">Crispy Gyoza Must-Order</button>
+</div>
+</div>
+<!-- Text Area with Markdown-like Bar -->
+<div>
+<div class="flex items-center justify-between pb-1.5">
+<label class="font-title-md text-title-md text-on-surface" for="review-content">Your Tasting Notes &amp; Broth Critique</label>
+<div class="flex items-center gap-1 text-outline">
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface">format_bold</span>
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface">format_italic</span>
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface">format_list_bulleted</span>
+</div>
+</div>
+<textarea class="w-full p-space-sm rounded-xl bg-surface-container-low text-body-md font-body-md text-on-surface placeholder:text-outline focus:bg-surface-container-lowest focus:outline-none transition-colors resize-none" id="review-content" placeholder="Detail your experience: How was the koshi noodle bite? Did the charred corn balance the miso richness? Any line recommendations?" rows="4"></textarea>
+</div>
+<!-- Photo Upload Dropzone -->
+<div>
+<label class="block font-title-md text-title-md text-on-surface mb-2">Upload Proof of Bite</label>
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-[32px] text-primary mb-1">cloud_upload</span>
+<p class="font-title-md text-title-md text-on-surface">Drag &amp; drop dish snapshot, or <span class="text-primary underline">browse</span></p>
+<p class="font-label-sm text-label-sm text-outline mt-0.5">JPG, PNG, HEIC up to 15MB • GPS geotag verified</p>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="flex items-center justify-end gap-space-xs pt-space-xs">
+<button class="h-10 px-4 rounded-xl text-on-surface-variant hover:text-on-surface font-title-md text-title-md transition-colors" type="button">Discard Draft</button>
+<button class="h-10 px-6 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-title-md text-title-md transition-all shadow-sm" id="publish-review-btn" type="submit">Publish Review</button>
+</div>
+</form>
+</section>
+<!-- Section 6: Community Discussion & Filtered Threaded Comments -->
+<section class="rounded-2xl bg-surface-container-lowest p-space-md md:p-space-lg shadow-sm space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-xs">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Community Bites &amp; Discussions</h3>
+<p class="font-body-sm text-body-sm text-outline">142 reviews and discussions from verified Williamsburg diners</p>
+</div>
+<!-- Comment Filters -->
+<div class="flex items-center gap-1.5 p-1 rounded-xl bg-surface-container-high text-body-sm font-label-md">
+<button class="px-3 py-1 rounded-lg bg-surface-container-lowest text-on-surface shadow-xs">Most Helpful</button>
+<button class="px-3 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors">Newest</button>
+<button class="px-3 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">photo_camera</span> Photos Only
+              </button>
+</div>
+</div>
+<!-- Thread 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low space-y-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<img alt="Elena Rostova Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Avatar portrait of an energetic young female food photographer in Brooklyn, casual stylish denim and warm ambient cafe light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt8GH4UXkAp9Mx_2DEWbma4yalNVX4t2TI4FKEVvSa-uPwE_NKz1tZYNcv87XeV5C89K12Q2uOv6KkZvXBuWOzAMKUmhtu9seQry0nEbAnYa7CxQkQx0zqUoeMqzbGWnIhQRwvAz90XadvpnmFBbWQ4tDKP09fkEX0Fghm-C2jECSphJSlATbtva_ONZwmBSZFP2blyYURuE8403UGJLUiCSFRf4sYlmPBNjanFVA"/>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface">Elena Rostova</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-high text-on-surface">Verified Eater</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Visited yesterday • Rated 5.0 ★</span>
+</div>
+</div>
+<button class="p-1 rounded-lg text-outline hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              Can confirm 100% regarding the corn! I was skeptical about butter in ramen because it often separates and makes the broth greasy, but the emulsification here is chef-level. Also ordered the cucumber salad to reset the palate between slurps—essential move!
+            </p>
+<!-- Attached Diner Photo -->
+<div class="flex items-center gap-space-xs">
+<img alt="Elena Diner Photo" class="w-24 h-24 rounded-xl object-cover shadow-xs" data-alt="Smartphone photo taken from diner perspective showing the half eaten bowl of ramen with chopsticks resting across ceramic rim and empty gyoza plate, authentic casual aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPM-zgpyMx8LqQ_E5ikQidL7xhy4-c6dObuhaCOoAph41wHIAeZlFd-xqmidZCtGyLFULX5DDAzQfToEB1zIE7VHkwsOz4Z2HgjumP3CwVj9aZWCIah_ce3yKok1iG49NUlR8O1H9bxJc9Su8erkixu_pPqW8sUYRteQrWXoEpRzy-HK9_tu80o6GFtfkHOw5qfdcEsWvW7bqsC-noqnvoQXWkHc-E4q5F19rRFvw"/>
+<div class="p-2 rounded-xl bg-surface-container font-label-sm text-label-sm text-outline max-w-[200px]">
+                Elena added 1 photo: “The empty bowl aftermath. Broth completely polished.”
+              </div>
+</div>
+<!-- Reaction & Action Bar -->
+<div class="flex items-center gap-space-md pt-1 text-body-sm font-label-md text-outline">
+<button class="flex items-center gap-1 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span>38 Helpful</span>
+</button>
+<button class="reply-toggle-btn flex items-center gap-1 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">reply</span>
+<span>Reply</span>
+</button>
+</div>
+<!-- Nested Reply -->
+<div class="ml-6 pl-space-sm space-y-space-sm pt-space-xs">
+<div class="flex items-start gap-space-xs">
+<img alt="Chef Kenji Avatar" class="w-8 h-8 rounded-full object-cover" data-alt="Modern male chef headshot in black t-shirt standing in restaurant interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFeqb_AxRv_RMwdtNhh9q2_hV21SG9eveROBNaSS6imxxD_k7rR412Nu5IYl4agKdicpvW8tF00FtPkpCw71NylHYyF9Bhe8JQvFUdbNT8ULyV2Pk6SbEYpD6lNTyoz56HhLkjyFoCmAucfsBsmmNYcI7tTgFBrMuqf5D5PzfWza3sZvLgtdRi_Ime5XheoGFIdwJRVxcFI_NFqgUAObE1j5lr3loxEG8oLxrgPFY"/>
+<div class="flex-1 p-space-sm rounded-xl bg-surface-container-lowest shadow-xs">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-title-md text-title-md text-on-surface">Kenji Sato (Owner @ Nami Nami)</span>
+<span class="px-1.5 py-0.2 rounded font-label-sm text-label-sm bg-primary/10 text-primary">Head Chef</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                    Thank you Elena! We whisk in a dash of roasted chicken collagen to help bind the Hokkaido butter to the tare. Glad the cucumber salad helped cut through the fat!
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Thread 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low space-y-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<img alt="Marcus Brody Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of an urban foodie traveler guy smiling with sunglasses on head, outdoors in Brooklyn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_4TYjPc40FlDVMnt7yzJUUEMqMYoY8Tft9LdXeR5cLjIn6qbW807tlitAzF6cnoawea2u3vmi5QBEMu158UeLux354BplF4Vt3lfhiLEvsnzYgBUnpcAVLrKShdsmnrgIW9FfkBB56ynciWxEVJLK1GkXhKPxpjRnFqDs31KYI-JRfU25DEYdw4qZd6f4WkPD79DT4895OrRkQ3YI9XVN61kbCJbwufz2ssONxEw"/>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface">Marcus Brody</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-high text-on-surface">Ramen Connoisseur</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Visited Oct 20, 2024 • Rated 4.5 ★</span>
+</div>
+</div>
+<button class="p-1 rounded-lg text-outline hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              Noodles were indeed cooked to absolute perfection. Only slight dock on value: $21.50 is on the higher end for Williamsburg ramen, but given the quality of the Berkshire chashu cut, it’s justifiable once a month. The chili rayu on the side is non-negotiable!
+            </p>
+<div class="flex items-center gap-space-md pt-1 text-body-sm font-label-md text-outline">
+<button class="flex items-center gap-1 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span>14 Helpful</span>
+</button>
+<button class="flex items-center gap-1 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">reply</span>
+<span>Reply</span>
+</button>
+</div>
+</div>
+<!-- Quick Reply Bar -->
+<div class="flex items-center gap-space-xs pt-space-xs">
+<img alt="Current User" class="w-9 h-9 rounded-full object-cover" data-alt="CurrentUser profile picture thumbnail smiling foodie avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHR3rwiiUE6mMox06DYXWjGKWik-Ru1wzP4qxRzQBl_Y4A7ABs3fxh4PtLUI_FoyDbOHbgRXmQZ7muXslZrVGCEleGoz-RDFg0EcX544Wp3lkIHgaWfn-fGSIgw1Ys2-1bPE1Cf5RnyP4ttTxjvYEK6rAp8AJz_tjGAUoNs27sayYVCU9PzOm5qq_kUxXblWI9ZNIrUkFf8ENzuJa4bQMLr4HFeEZVIvYCHHrbPoI"/>
+<div class="relative flex-1">
+<input class="w-full h-10 px-4 rounded-xl bg-surface-container-low focus:bg-surface-container-lowest focus:outline-none font-body-sm text-body-sm text-on-surface placeholder:text-outline transition-colors shadow-xs" placeholder="Add a public comment or question for diners..." type="text"/>
+</div>
+<button class="h-10 px-4 rounded-xl bg-on-surface text-surface hover:bg-on-surface-variant font-title-md text-title-md transition-colors shrink-0" type="button">Send</button>
+</div>
+</section>
+</div>
+<!-- Sticky Sidebar (4 cols) -->
+<aside class="lg:col-span-4 space-y-space-md sticky top-24">
+<!-- Location Card & Hours -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-sm" id="map-section">
+<div class="flex items-center justify-between">
+<h4 class="font-title-lg text-title-lg text-on-surface">Spot Location &amp; Hours</h4>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-[#15803d]/10 text-[#15803d]">Open Today</span>
+</div>
+<!-- Static Map Preview -->
+<div class="w-full h-44 rounded-xl bg-cover bg-center relative overflow-hidden shadow-xs" data-location="142 Bedford Ave, Brooklyn, NY" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDitgumGSopeXZo4dSWoI970sOj_gFcVpWyfEGkd95vQTgdQxxTAioOYXz_sOWK83cYu5ZUnnAc0naatXBXUSHE8v0LJrajLGoHkInT06-NMkQhvKx7Ykasewr06OjYmLYpe1pBiJikUAogrb8lPOg4pJmW4nS915tNEFAwktnuaWmt59pJo4swW4QEawTvzFmltvf1kJUCKg0GtWS3s8iC4UNGA_jJapn8ETiiOmg')">
+<div class="absolute inset-0 bg-on-background/15 pointer-events-none"></div>
+<div class="absolute bottom-2 left-2 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg text-label-sm font-label-md text-on-surface flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span>
+<span>Williamsburg North</span>
+</div>
+</div>
+<div class="space-y-1.5 font-body-sm text-body-sm text-on-surface pt-1">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 mt-0.5">location_on</span>
+<span>142 Bedford Ave, Brooklyn, NY 11211 (Near N 9th St)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 mt-0.5">schedule</span>
+<div>
+<p class="font-title-md text-on-surface">Dinner: 5:30 PM – 11:00 PM</p>
+<p class="text-outline">Lunch (Sat &amp; Sun only): 12:00 PM – 3:30 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 mt-0.5">train</span>
+<span class="text-outline">L Train to Bedford Ave Station (2 min walk)</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<a class="h-9 rounded-xl bg-surface-container-high hover:bg-surface-container-highest transition-colors flex items-center justify-center gap-1 font-title-md text-title-md text-on-surface" href="https://maps.google.com" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Directions</span>
+</a>
+<button class="h-9 rounded-xl bg-surface-container-high hover:bg-surface-container-highest transition-colors flex items-center justify-center gap-1 font-title-md text-title-md text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Spot</span>
+</button>
+</div>
+</div>
+<!-- Flavor Profile Radar/Spectrum Card -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-sm">
+<h4 class="font-title-lg text-title-lg text-on-surface">Sensory Taste Profile</h4>
+<div class="space-y-2.5 pt-1">
+<div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
+<span>Richness &amp; Density</span>
+<span class="text-primary font-bold">Heavy (95%)</span>
+</div>
+<div class="h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 95%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
+<span>Umami Intensity</span>
+<span class="text-secondary font-bold">Explosive (98%)</span>
+</div>
+<div class="h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 98%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
+<span>Spice &amp; Heat</span>
+<span class="text-outline font-bold">Mild Heat (40%)</span>
+</div>
+<div class="h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary-fixed-variant rounded-full" style="width: 40%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
+<span>Sweetness (Mirin &amp; Corn)</span>
+<span class="text-outline font-bold">Balanced (50%)</span>
+</div>
+<div class="h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary-fixed-dim rounded-full" style="width: 50%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 7: More Bites Nearby in Williamsburg -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<h4 class="font-title-lg text-title-lg text-on-surface">More Bites Nearby</h4>
+<a class="text-primary font-label-md text-label-md hover:underline" data-path="popular-spots" href="#">Explore 24 Spots</a>
+</div>
+<div class="space-y-space-sm pt-1">
+<!-- Nearby Spot 1 -->
+<a class="group flex items-center gap-space-sm p-2 rounded-xl hover:bg-surface-container transition-colors" href="#">
+<img alt="Katsu Sandos at Rule of Thirds" class="w-16 h-16 rounded-xl object-cover shrink-0 shadow-xs" data-alt="Crispy golden Japanese katsu sando sandwich served on fluffy white milk bread with shredded cabbage, gourmet izakaya presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKsTIR5SS2mmh9oVcBMnD1J_hDDfkR3lxMZVhAvEQXFmNcrBwJ3Oylf7jR4-2psB-IJwf8GSPgGtAMrd7IjraXwq8czQUWUYcL4l8ColVEw6FNm-4Kwm6F4-XoU4yCYpL7PODmkD_vh8JLaIPxHz4okFo9kfXuikjPbhXHwLGz7JAQ4vXqTA5tn-p7ylI_mxC_KW_mk8kXXvluy5XGbdSlJ2efeOGA3Z9y-CB4YSM"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<h5 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors truncate">Pork Katsu Sando</h5>
+<span class="font-label-sm text-label-sm text-secondary font-bold shrink-0">4.8 ★</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline truncate">Rule of Thirds • Greenpoint</p>
+<span class="font-label-sm text-label-sm text-primary">0.4 mi away</span>
+</div>
+</a>
+<!-- Nearby Spot 2 -->
+<a class="group flex items-center gap-space-sm p-2 rounded-xl hover:bg-surface-container transition-colors" href="#">
+<img alt="Matcha Soft Serve at Cha An" class="w-16 h-16 rounded-xl object-cover shrink-0 shadow-xs" data-alt="Traditional Japanese matcha soft serve swirl cone topped with toasted black sesame and roasted mochi, aesthetic street food shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Rc1Ow2be4w9e1p8qPMbFCv9A9VWebnNmtY85XfwemQSp_h_-wDj__B-1UoOX6nxYXSfdRW4McAOXkYQt4wsocp-1ZIypNE3tfZTp7cIXlhJACD-DelP9a2EdF5uhlPB2xV-EOK9YEyL7ChY6IiF3a6e25j5TppLPYthE_pVYZy5MOihAFuAYOJoJzp2VejyOzUiB2Lnghej2qHMY43LU_EjheH1B3i3tpOVCuIg"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<h5 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors truncate">Uji Matcha Parfait</h5>
+<span class="font-label-sm text-label-sm text-secondary font-bold shrink-0">4.7 ★</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline truncate">Moge Tea &amp; Desserts</p>
+<span class="font-label-sm text-label-sm text-primary">0.2 mi away</span>
+</div>
+</a>
+<!-- Nearby Spot 3 -->
+<a class="group flex items-center gap-space-sm p-2 rounded-xl hover:bg-surface-container transition-colors" href="#">
+<img alt="Tsukune Yakitori at Salt &amp; Charcoal" class="w-16 h-16 rounded-xl object-cover shrink-0 shadow-xs" data-alt="Sizzling Japanese binchotan skewers of chicken tsukune meatball with raw organic egg yolk dip, smokey izakaya grill atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl9MgEijPHGmUziXnBymAFF_GF_0y8KTqWVSctHGvH6tTZKHeXRUKd8gRV9qJzQtZDyX2pZV4_2sWnCbbU_nCi4sECZUgEygDDAf5XYO9wwDnrCQDp5ofdLh3HSdT4aiKpBzg2wz0E_zxjHdfP2-5keJdKceEDmrr18uzMXJvGwltzDwDnPpwSulWSabp-ShD5Txvb-vLAVPpNADAzWkAEae7gRoscU-OrFJBGzEY"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<h5 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors truncate">Tsukune Skewers</h5>
+<span class="font-label-sm text-label-sm text-secondary font-bold shrink-0">4.9 ★</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline truncate">Salt &amp; Charcoal • Williamsburg</p>
+<span class="font-label-sm text-label-sm text-primary">0.3 mi away</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Curated Culinary Credential Badge -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 shadow-xs flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px] text-primary">verified_user</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-on-surface">Tastewave Clean Review Pledge</p>
+<p class="font-body-sm text-body-sm text-outline">Zero paid sponsorships. Critic meals are conducted anonymously with full retail receipts.</p>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<script>
+    // Micro-interactions and simple state logic
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Bookmark button toggle
+      const bookmarkBtn = document.getElementById('bookmark-btn');
+      const bookmarkIcon = document.getElementById('bookmark-icon');
+      const bookmarkText = document.getElementById('bookmark-text');
+      let isBookmarked = false;
+
+      bookmarkBtn?.addEventListener('click', () => {
+        isBookmarked = !isBookmarked;
+        if (isBookmarked) {
+          bookmarkIcon.textContent = 'bookmark';
+          bookmarkIcon.style.fontVariationSettings = "'FILL' 1";
+          bookmarkText.textContent = 'Saved to Bites';
+          bookmarkBtn.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+        } else {
+          bookmarkIcon.textContent = 'bookmark_border';
+          bookmarkIcon.style.fontVariationSettings = "'FILL' 0";
+          bookmarkText.textContent = 'Save Bite';
+          bookmarkBtn.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+        }
+      });
+
+      // 2. Log Bite celebration
+      const logBiteBtn = document.getElementById('log-bite-btn');
+      logBiteBtn?.addEventListener('click', () => {
+        const originalText = logBiteBtn.innerHTML;
+        logBiteBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span><span>Bite Logged!</span>';
+        logBiteBtn.classList.replace('bg-primary', 'bg-[#15803d]');
+        setTimeout(() => {
+          logBiteBtn.innerHTML = originalText;
+          logBiteBtn.classList.replace('bg-[#15803d]', 'bg-primary');
+        }, 2500);
+      });
+
+      // 3. Star rating selector
+      const starContainer = document.getElementById('star-container');
+      const stars = starContainer?.querySelectorAll('.star-btn');
+      const starLabel = document.getElementById('star-label');
+      let currentRating = 0;
+      const ratingDescriptions = [
+        'Select your rating',
+        '1.0 - Disappointing broth, skip it',
+        '2.0 - Passable but overhyped',
+        '3.0 - Standard neighborhood bowl',
+        '4.0 - Really good, highly recommended',
+        '5.0 - Mind-blowing, top tier ramen!'
+      ];
+
+      stars?.forEach(star => {
+        star.addEventListener('mouseenter', () => {
+          const val = parseInt(star.getAttribute('data-val'), 10);
+          highlightStars(val);
+          if (starLabel) starLabel.textContent = ratingDescriptions[val];
+        });
+
+        star.addEventListener('click', () => {
+          currentRating = parseInt(star.getAttribute('data-val'), 10);
+          highlightStars(currentRating);
+          if (starLabel) starLabel.textContent = ratingDescriptions[currentRating];
+        });
+      });
+
+      starContainer?.addEventListener('mouseleave', () => {
+        highlightStars(currentRating);
+        if (starLabel) starLabel.textContent = ratingDescriptions[currentRating] || 'Click stars to rate this bowl';
+      });
+
+      function highlightStars(count) {
+        stars?.forEach(s => {
+          const val = parseInt(s.getAttribute('data-val'), 10);
+          if (val <= count) {
+            s.classList.remove('text-surface-dim');
+            s.classList.add('text-[#F59E0B]');
+          } else {
+            s.classList.remove('text-[#F59E0B]');
+            s.classList.add('text-surface-dim');
+          }
+        });
+      }
+
+      // 4. Quick tags toggle
+      const quickTags = document.querySelectorAll('.tag-chip');
+      quickTags.forEach(chip => {
+        chip.addEventListener('click', () => {
+          chip.classList.toggle('bg-on-surface');
+          chip.classList.toggle('text-surface');
+          chip.classList.toggle('bg-surface-container');
+          chip.classList.toggle('text-on-surface');
+        });
+      });
+
+      // 5. Follow author button toggle
+      const followAuthorBtn = document.getElementById('follow-author-btn');
+      let isFollowing = false;
+      followAuthorBtn?.addEventListener('click', () => {
+        isFollowing = !isFollowing;
+        followAuthorBtn.textContent = isFollowing ? 'Following' : 'Follow';
+        if (isFollowing) {
+          followAuthorBtn.classList.add('bg-on-surface', 'text-surface');
+          followAuthorBtn.classList.remove('bg-surface-container', 'text-on-surface');
+        } else {
+          followAuthorBtn.classList.remove('bg-on-surface', 'text-surface');
+          followAuthorBtn.classList.add('bg-surface-container', 'text-on-surface');
+        }
+      });
+
+      // 6. Form publish submission toast emulation
+      const publishBtn = document.getElementById('publish-review-btn');
+      publishBtn?.addEventListener('click', () => {
+        const textarea = document.getElementById('review-content');
+        if (!textarea.value.trim() && currentRating === 0) {
+          alert('Please select a rating and write a few tasting notes first!');
+          return;
+        }
+        publishBtn.textContent = 'Posting...';
+        setTimeout(() => {
+          publishBtn.textContent = 'Published to Feed ✓';
+          publishBtn.classList.replace('bg-primary', 'bg-[#15803d]');
+          textarea.value = '';
+          setTimeout(() => {
+            publishBtn.textContent = 'Publish Review';
+            publishBtn.classList.replace('bg-[#15803d]', 'bg-primary');
+          }, 2000);
+        }, 700);
+      });
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 py-space-xl mt-space-xl"><div class="max-w-[1280px] mx-auto px-margin"><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start pb-space-lg border-b border-outline-variant/20"><div class="md:col-span-4"><div class="flex items-center gap-space-xs mb-space-sm"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Tastewave</span><span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">CULINARY CLUB</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mb-space-sm">Independently curated dispatches, community taste reviews, and neighborhood food cartographic guides. All tastings follow rigorous culinary guidelines.</p><div class="flex items-center gap-space-md"><a class="font-label-md text-label-md text-outline hover:text-on-surface transition-colors underline underline-offset-4" data-path="community-guidelines" href="#">Community Guidelines</a><a class="font-label-md text-label-md text-outline hover:text-on-surface transition-colors underline underline-offset-4" data-path="editorial-curation-standards" href="#">Editorial Standards</a></div></div><div class="md:col-span-3"><h3 class="font-title-md text-title-md text-on-surface mb-space-sm">Explore Neighborhoods</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="popular-spots" href="#">Brooklyn Waterfront</a></li><li><a class="hover:text-primary transition-colors" data-path="popular-spots" href="#">Lower East Side</a></li><li><a class="hover:text-primary transition-colors" data-path="popular-spots" href="#">Jackson Heights</a></li><li><a class="hover:text-primary transition-colors" data-path="popular-spots" href="#">West Village Kitchens</a></li></ul></div><div class="md:col-span-5"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs">Weekly Neighborhood Digest</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Receive hand-tested secret menus, chef interviews, and newly opened bakery alerts every Thursday morning.</p><form class="flex items-center gap-space-xs max-w-md" onsubmit="event.preventDefault();"><input class="flex-1 h-10 px-3.5 rounded-lg border border-outline-variant/60 bg-surface focus:bg-surface-container-lowest focus:border-primary focus:outline-none transition-colors font-body-sm text-body-sm text-on-surface placeholder:text-outline" placeholder="Your email for the dispatch..." type="email"/><button class="h-10 px-4 rounded-lg bg-on-surface text-surface hover:bg-on-surface-variant transition-colors font-title-md text-title-md shrink-0" type="submit">Subscribe</button></form></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm text-outline font-label-md text-label-md"><p>© 2025 Tastewave Culinary Media Inc. Taste responsibly.</p><div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" data-path="terms-of-service" href="#">Terms of Service</a><a class="hover:text-on-surface transition-colors" data-path="food-map" href="#">Interactive Map</a></div></div></div></footer></body></html>

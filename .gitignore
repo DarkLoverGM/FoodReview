@@ -1,0 +1,32 @@
+# Docs & scripts (not pushed)
+*.md
+*.sh
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*service-account*.json
+firebase-adminsdk*.json
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Runtime data
+docker-data/
+njs/uploads/
+
+# Logs / OS / IDE
+*.log
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,100 @@
+# Tastewave: MySQL + njs API + blog-app (Next.js)
+#   docker compose up -d --build     -> web http://localhost:3000, API http://localhost:3001/api/v1
+# MySQL data + uploaded photos live in DATA_DIR (run.sh sets it from STORAGE in .env: local disk or USB).
+# The folders must exist (run.sh creates them): with STORAGE=usb and the USB unplugged, the bind mounts
+# refuse to start instead of silently creating empty folders on the system disk.
+name: tastewave
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ:-Asia/Ho_Chi_Minh} # same clock as XAMPP / the host (DATETIME columns have no time zone)
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASS}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      # USB flash is slow at fsync: flush the redo log once per second instead of on every commit
+      # (an OS crash / unplug can lose the last ~1s of writes; the data files stay consistent).
+      - --innodb-flush-log-at-trx-commit=2
+      # Single dev server, no replication: the binary log only adds extra synced writes
+      - --disable-log-bin
+    ports:
+      - "${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - type: bind
+        source: ${DATA_DIR}/mysql
+        target: /var/lib/mysql
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      # First start initializes the data dir on the USB, which can take several minutes
+      start_period: 600s
+
+  api:
+    build: ./njs
+    restart: unless-stopped
+    env_file: ./njs/.env # JWT secret etc.; DB settings below override it
+    environment:
+      TZ: ${TZ:-Asia/Ho_Chi_Minh}
+      PORT: 3001
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_USER: ${DB_USER}
+      DB_PASS: ${DB_PASS}
+      DB_NAME: ${DB_NAME}
+      DB_SYNC: "true"
+      SEED_ON_BOOT: "true"
+      UPLOAD_DIR: /app/uploads
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+      # Socket.IO CORS + links in push notifications
+      WEB_ORIGIN: http://localhost:${WEB_PORT:-3000}
+    ports:
+      - "${API_PORT:-3001}:3001"
+    volumes:
+      # Photos uploaded through the site, next to the MySQL data (local disk or USB)
+      - type: bind
+        source: ${DATA_DIR}/uploads
+        target: /app/uploads
+        bind:
+          create_host_path: false
+    depends_on:
+      mysql:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/api/v1/content/quick-tags').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      # First start creates the tables + seeds; on the USB that takes ~15-25 min (healthy as soon as it answers)
+      start_period: 1800s
+
+  web:
+    build: ./blog-app
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ:-Asia/Ho_Chi_Minh}
+      API_URL: http://api:3001/api/v1
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+      # Socket.IO: the browser connects to the API directly, on the host port
+      SOCKET_URL: http://localhost:${API_PORT:-3001}
+      # Read by `next build`, which runs when the container starts (see blog-app/Dockerfile)
+      NEXT_PUBLIC_FIREBASE_API_KEY: ${NEXT_PUBLIC_FIREBASE_API_KEY:-}
+      NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ${NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN:-}
+      NEXT_PUBLIC_FIREBASE_PROJECT_ID: ${NEXT_PUBLIC_FIREBASE_PROJECT_ID:-}
+      NEXT_PUBLIC_FIREBASE_APP_ID: ${NEXT_PUBLIC_FIREBASE_APP_ID:-}
+      NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: ${NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID:-}
+      NEXT_PUBLIC_FIREBASE_VAPID_KEY: ${NEXT_PUBLIC_FIREBASE_VAPID_KEY:-}
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    depends_on:
+      api:
+        condition: service_healthy

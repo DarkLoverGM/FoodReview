@@ -1,0 +1,25 @@
+import SavedBites from "@/app/components/site/SavedBites";
+import { Container, Kicker } from "@/app/components/site/ui";
+import { getI18n } from "@/app/i18n/server";
+import FreshOnNavigate from "@/app/components/site/FreshOnNavigate";
+
+export async function generateMetadata() {
+  const { t } = await getI18n();
+  return { title: t.meta.saved };
+}
+
+export default async function SavedPage() {
+  const { t } = await getI18n();
+  return (
+    <FreshOnNavigate>
+      <Container className="pt-8">
+        <div className="mb-6">
+          <Kicker>{t.pages.saved.kicker}</Kicker>
+          <h1 className="font-heading text-[32px] font-bold text-on-surface md:text-headline-lg">{t.pages.saved.title}</h1>
+          <p className="text-on-surface-variant">{t.pages.saved.text}</p>
+        </div>
+        <SavedBites />
+      </Container>
+    </FreshOnNavigate>
+  );
+}
